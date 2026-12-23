@@ -1,0 +1,3178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Flour & Fire | Artisan Bakery Website Concept</title>
+
+<link rel="icon" type="image/png" href="croissant.png">
+
+<meta name="description"
+content="An independent student website concept inspired by Flour & Fire, artisan breads and handcrafted baking in Bengaluru.">
+
+<meta name="keywords"
+content="Flour and Fire, Flour & Fire, artisan bakery, sourdough, bakery, Bengaluru">
+
+<meta name="author" content="Independent Student Project">
+<meta name="theme-color" content="#4b3023">
+
+<meta property="og:title"
+content="Flour & Fire | The Art of Artisan Baking">
+
+<meta property="og:description"
+content="An independent concept celebrating artisan breads and handcrafted baking.">
+
+<meta property="og:type" content="website">
+
+<style>
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+:root {
+  --brand: #a66b43;
+  --brand-dark: #4b3023;
+  --ink: #29231f;
+  --paper: #faf5ed;
+  --muted: #81766c;
+  --cream: #fffaf3;
+  --border: #ead8c5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+}
+
+section {
+  padding: 75px 7%;
+}
+
+h2 {
+  font-size: 30px;
+  color: var(--brand-dark);
+  margin-bottom: 8px;
+}
+
+.sub {
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+.section-tag {
+  color: var(--brand);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+/* =========================
+   STUDENT PROJECT NOTICE
+========================= */
+
+.project-notice {
+  background: #f0dfca;
+  color: #563a2b;
+  padding: 9px 15px;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: .2px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+  position: sticky;
+  top: 0;
+  background: #fffdf9;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 7%;
+  z-index: 100;
+  gap: 20px;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-weight: 800;
+  font-size: 23px;
+  color: var(--brand-dark);
+  white-space: nowrap;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--brand);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  padding: 90px 8%;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(35, 22, 15, .88),
+      rgba(35, 22, 15, .25)
+    ),
+    url("https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=1600")
+    center/cover no-repeat;
+
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-tag {
+  color: #f2c99d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 6vw, 70px);
+  line-height: 1.15;
+  margin: 22px 0;
+  animation: rise .7s ease both;
+}
+
+.hero h1 span {
+  color: #f2c99d;
+}
+
+.hero p {
+  max-width: 540px;
+  margin-bottom: 30px;
+  font-size: 17px;
+  color: #f5e9dd;
+  animation: rise .7s ease .15s both;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background: #f2c99d;
+  color: #3e251b;
+  padding: 13px 27px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: white;
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.btn-outline:hover {
+  color: var(--brand-dark);
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-image {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.1);
+}
+
+.about-content h2 {
+  font-family: Georgia, serif;
+  font-size: 35px;
+  margin: 12px 0 20px;
+}
+
+.about-content p {
+  color: var(--muted);
+  margin-bottom: 16px;
+  line-height: 1.9;
+}
+
+/* =========================
+   PRODUCT SECTION
+========================= */
+
+.menu-section {
+  background: #fffaf3;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(92,53,36,.14);
+}
+
+.product-image {
+  width: 100%;
+  height: 235px;
+  object-fit: cover;
+  display: block;
+}
+
+.product-info {
+  padding: 22px;
+}
+
+.product-tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #8b5e3c;
+  background: #f5e6d5;
+  padding: 5px 11px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.product-info h3 {
+  color: var(--brand-dark);
+  margin-bottom: 8px;
+  font-size: 19px;
+}
+
+.product-info p {
+  color: var(--muted);
+  font-size: 14px;
+  min-height: 65px;
+}
+
+.product-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--brand);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.product-link:hover {
+  color: var(--brand-dark);
+}
+
+/* =========================
+   GALLERY SECTION
+========================= */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.gallery-item {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: .3s;
+}
+
+.gallery-item:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 28px rgba(92,53,36,.15);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-item h3 {
+  padding: 17px;
+  color: var(--brand-dark);
+  font-family: Georgia, serif;
+}
+
+/* =========================
+   EXPERIENCE SECTION
+========================= */
+
+.experience-section {
+  background: #f0e3d4;
+  text-align: center;
+}
+
+.experience-section h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.experience-section > p {
+  color: #79685b;
+  max-width: 650px;
+  margin: 0 auto 35px;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.experience-card {
+  background: #fffaf3;
+  border-radius: 18px;
+  padding: 30px 22px;
+  transition: .3s;
+}
+
+.experience-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.experience-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.experience-card h3 {
+  color: var(--brand-dark);
+  margin-bottom: 10px;
+}
+
+.experience-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+  background: #fff6e9;
+  text-align: center;
+  padding: 85px 8%;
+}
+
+.contact-section h2 {
+  margin: 15px 0;
+  font-family: Georgia, serif;
+  font-size: 35px;
+}
+
+.contact-intro {
+  color: #806f63;
+  max-width: 570px;
+  margin: 0 auto 35px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.contact-card {
+  background: white;
+  padding: 32px 24px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(60,35,20,.08);
+  transition: .3s;
+}
+
+.contact-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 30px rgba(60,35,20,.14);
+}
+
+.contact-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.contact-card h3 {
+  color: var(--brand-dark);
+  margin-bottom: 12px;
+}
+
+.contact-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.contact-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--brand);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+  background: #302019;
+  color: #fff6e9;
+  padding: 55px 8% 20px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 45px;
+  max-width: 1150px;
+  margin: auto;
+  padding-bottom: 40px;
+}
+
+.footer-brand h2 {
+  color: #f2c99d;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.footer-brand p {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.footer-brand span {
+  color: #c8b6a8;
+  font-size: 14px;
+}
+
+.footer-links,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  color: #f2c99d;
+  margin-bottom: 8px;
+}
+
+.footer-links a,
+.footer-contact a {
+  color: #e7d9ce;
+  text-decoration: none;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: #f2c99d;
+}
+
+.footer-contact p {
+  color: #e7d9ce;
+  font-size: 14px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.18);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: #c8b6a8;
+  font-size: 13px;
+}
+
+.footer-bottom a {
+  color: #f2c99d;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* =========================
+   FLOATING BACK TO TOP
+========================= */
+.back-to-top {
+  position: fixed;
+  right: 25px;
+  bottom: 100px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: var(--brand-dark);
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,.2);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: .3s ease;
+  z-index: 9998;
+  pointer-events: none;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background: var(--brand);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width: 800px) {
+  .contact-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+  nav {
+    flex-direction: column;
+    padding: 14px 4%;
+  }
+
+  nav ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .about-section {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image {
+    height: 320px;
+  }
+
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media(max-width: 640px) {
+  .contact-grid {
+  grid-template-columns: 1fr;
+}
+
+  section {
+    padding: 48px 5%;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+  .hero {
+    min-height: 520px;
+    padding: 65px 6%;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-section {
+    padding: 60px 6%;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .gallery-item img {
+    height: 210px;
+  }
+
+ .back-to-top {
+  right: 15px;
+  bottom: 20px;
+}
+}
+
+/* Accessibility */
+
+@media(prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  * {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 35px;
+}
+
+.review-card {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  text-align: center;
+}
+
+.review-card .stars {
+  color: var(--brand);
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.review-card h3 {
+  color: var(--brand-dark);
+  margin-bottom: 12px;
+}
+
+.review-card p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.review-card span {
+  color: var(--brand);
+  font-weight: 600;
+}
+
+/* WhatsApp icon inside contact card */
+.whatsapp-icon {
+  width: 48px;
+  height: 48px;
+  color: #25D366;
+  margin: 0 auto 15px;
+}
+
+.whatsapp-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Floating WhatsApp button */
+.floating-whatsapp {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 60px;
+  height: 60px;
+  background: #25D366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.floating-whatsapp svg {
+  width: 34px;
+  height: 34px;
+}
+
+.floating-whatsapp:hover {
+  background: #1ebe5d;
+  transform: scale(1.1);
+}
+
+@media (max-width: 640px) {
+  .floating-whatsapp {
+    right: 16px;
+    bottom: 18px;
+    width: 55px;
+    height: 55px;
+  }
+}
+.footer-back-top {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--brand);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-back-top:hover {
+  color: var(--brand-dark);
+  text-decoration: underline;
+}
+
+/* MENU SEARCH AND FILTERS */
+
+.menu-controls {
+  max-width: 750px;
+  margin: 30px auto 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu-search {
+  width: 100%;
+  max-width: 480px;
+}
+
+.menu-search input {
+  width: 100%;
+  padding: 15px 20px;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.menu-search input:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(166, 107, 67, 0.12);
+}
+
+.menu-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-btn {
+  padding: 11px 22px;
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  background: var(--cream);
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--brand-dark);
+  color: white;
+  border-color: var(--brand-dark);
+}
+
+.product-card[hidden] {
+  display: none !important;
+}
+
+.no-menu-results {
+  text-align: center;
+  color: var(--muted);
+  margin: 30px 0;
+}
+
+@media (max-width: 640px) {
+  .menu-controls {
+    padding: 0 15px;
+  }
+
+  .menu-filters {
+    gap: 8px;
+  }
+
+  .filter-btn {
+    padding: 9px 15px;
+    font-size: 13px;
+  }
+}
+
+/* INTERACTIVE GALLERY LIGHTBOX */
+
+.gallery-item {
+  cursor: zoom-in;
+}
+
+.gallery-item img {
+  transition: transform 0.4s ease;
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(20, 15, 12, 0.94);
+  align-items: center;
+  justify-content: center;
+  padding: 65px 55px;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox-content {
+  max-width: 850px;
+  width: 100%;
+  text-align: center;
+}
+
+.lightbox-content img {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.lightbox-content p {
+  color: white;
+  margin-top: 15px;
+  font-size: 17px;
+}
+
+.lightbox button {
+  position: absolute;
+  border: none;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.lightbox button:hover {
+  background: var(--brand);
+}
+
+.lightbox-close {
+  top: 20px;
+  right: 25px;
+  width: 45px;
+  height: 45px;
+  font-size: 32px;
+}
+
+.lightbox-prev,
+.lightbox-next {
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  font-size: 23px;
+}
+
+.lightbox-prev {
+  left: 20px;
+}
+
+.lightbox-next {
+  right: 20px;
+}
+
+@media (max-width: 640px) {
+  .lightbox {
+    padding: 60px 45px;
+  }
+
+  .lightbox-prev {
+    left: 5px;
+  }
+
+  .lightbox-next {
+    right: 5px;
+  }
+
+  .lightbox-content img {
+    max-height: 60vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-item img,
+  .lightbox button {
+    transition: none;
+  }
+}
+
+/* FAQ ACCORDION */
+
+.faq-section {
+  padding: 90px 8%;
+  background: var(--paper);
+  text-align: center;
+}
+
+.faq-container {
+  max-width: 850px;
+  margin: 40px auto 0;
+  text-align: left;
+}
+
+.faq-item {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 22px 24px;
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-icon {
+  color: var(--brand);
+  font-size: 25px;
+  transition: transform 0.3s ease;
+}
+
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+
+.faq-answer p {
+  overflow: hidden;
+  margin: 0;
+  padding: 0 24px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.faq-item.open .faq-answer {
+  grid-template-rows: 1fr;
+}
+
+.faq-item.open .faq-answer p {
+  padding-bottom: 22px;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-question:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: -4px;
+}
+
+@media (max-width: 640px) {
+  .faq-section {
+    padding: 65px 6%;
+  }
+
+  .faq-question {
+    padding: 18px;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-answer,
+  .faq-icon {
+    transition: none;
+  }
+}
+
+/* DARK AND LIGHT MODE */
+
+.theme-toggle {
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 19px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--brand);
+  color: white;
+  transform: rotate(15deg);
+}
+
+/* DARK THEME COLOURS */
+
+body.dark-theme {
+  --brand: #d9a477;
+  --brand-dark: #2c211b;
+  --ink: #f5eee7;
+  --paper: #181614;
+  --muted: #b9aaa0;
+  --cream: #24201d;
+  --border: #493b32;
+
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* Common section backgrounds */
+
+body.dark-theme section,
+body.dark-theme .faq-section {
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+body.dark-theme .product-card,
+body.dark-theme .faq-item {
+  background: var(--cream);
+  border-color: var(--border);
+}
+
+body.dark-theme .product-info h3,
+body.dark-theme .faq-question,
+body.dark-theme .gallery-item h3 {
+  color: var(--ink);
+}
+
+body.dark-theme input,
+body.dark-theme textarea {
+  background: var(--cream);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+body.dark-theme .theme-toggle {
+  background: var(--cream);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body,
+  body section,
+  body .product-card,
+  body .faq-item {
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+/* DARK MODE TEXT VISIBILITY FIX */
+
+body.dark-theme {
+  color: var(--ink);
+}
+
+/* Headings and paragraphs */
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme h4,
+body.dark-theme p,
+body.dark-theme span,
+body.dark-theme li,
+body.dark-theme label {
+  color: var(--ink);
+}
+
+/* Navigation */
+body.dark-theme nav,
+body.dark-theme nav a,
+body.dark-theme .logo {
+  color: var(--ink);
+}
+
+/* Hero section */
+body.dark-theme .hero h1,
+body.dark-theme .hero h2,
+body.dark-theme .hero p {
+  color: var(--ink);
+}
+
+/* Menu cards */
+body.dark-theme .product-info h3,
+body.dark-theme .product-info p,
+body.dark-theme .product-tag,
+body.dark-theme .product-link {
+  color: var(--ink);
+}
+
+/* Gallery */
+body.dark-theme .gallery-item h3 {
+  color: var(--ink);
+}
+
+/* FAQ */
+body.dark-theme .faq-question,
+body.dark-theme .faq-answer p {
+  color: var(--ink);
+}
+
+/* Contact section */
+body.dark-theme .contact-card h3,
+body.dark-theme .contact-card p,
+body.dark-theme .contact-card a {
+  color: var(--ink);
+}
+
+/* Footer */
+body.dark-theme footer,
+body.dark-theme footer p,
+body.dark-theme footer a {
+  color: var(--ink);
+}
+
+/* Form fields */
+body.dark-theme input,
+body.dark-theme textarea,
+body.dark-theme select {
+  color: var(--ink);
+  background: var(--cream);
+}
+
+/* Placeholder text */
+body.dark-theme input::placeholder,
+body.dark-theme textarea::placeholder {
+  color: var(--muted);
+}
+
+/* DARK MODE NAVIGATION FIX */
+
+body.dark-theme nav,
+body.dark-theme #top {
+  background: #24201d !important;
+  color: #f5eee7 !important;
+  border-bottom: 1px solid #493b32;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+body.dark-theme nav a,
+body.dark-theme nav .logo,
+body.dark-theme .nav-links a {
+  color: #f5eee7 !important;
+}
+
+body.dark-theme nav a:hover,
+body.dark-theme .nav-links a:hover {
+  color: #d9a477 !important;
+}
+
+/* Mobile navigation menu, if it has a separate background */
+body.dark-theme .nav-links {
+  background: #24201d !important;
+}
+
+/* =================================
+   DARK MODE - FINAL TEXT FIXES
+================================= */
+
+/* PRODUCT NAMES AND DESCRIPTIONS */
+
+body.dark-theme .product-card .product-info h3,
+body.dark-theme .product-card .product-info p,
+body.dark-theme .product-card .product-info .product-tag,
+body.dark-theme .product-card .product-info .product-link {
+  color: #f5eee7 !important;
+}
+
+/* CONTACT SECTION */
+
+body.dark-theme #contact,
+body.dark-theme #contact h2,
+body.dark-theme #contact h3,
+body.dark-theme #contact p,
+body.dark-theme #contact span,
+body.dark-theme #contact a,
+body.dark-theme #contact label {
+  color: #f5eee7 !important;
+}
+
+body.dark-theme #contact .contact-card {
+  background: #24201d !important;
+  border-color: #493b32 !important;
+}
+
+body.dark-theme #contact .contact-card h3,
+body.dark-theme #contact .contact-card p,
+body.dark-theme #contact .contact-card a {
+  color: #f5eee7 !important;
+}
+
+/* BAKERY PHILOSOPHY / ABOUT SECTION */
+
+body.dark-theme #about,
+body.dark-theme #about h1,
+body.dark-theme #about h2,
+body.dark-theme #about h3,
+body.dark-theme #about p,
+body.dark-theme #about span,
+body.dark-theme #about li {
+  color: #f5eee7 !important;
+}
+
+body.dark-theme #about h2,
+body.dark-theme #about h3 {
+  color: #d9a477 !important;
+}
+
+/* KEEP SUBTITLES READABLE */
+
+body.dark-theme #about .sub,
+body.dark-theme #contact .sub {
+  color: #c5b7aa !important;
+}
+
+/* =====================================
+   DARK MODE - WHITE CARD BACKGROUND FIX
+===================================== */
+
+/* MENU PRODUCT CARDS */
+
+body.dark-theme #menu .product-card {
+  background: #24201d !important;
+  border: 1px solid #493b32 !important;
+  color: #f5eee7 !important;
+}
+
+body.dark-theme #menu .product-info {
+  background: #24201d !important;
+}
+
+body.dark-theme #menu .product-info h3,
+body.dark-theme #menu .product-info p,
+body.dark-theme #menu .product-tag,
+body.dark-theme #menu .product-link {
+  color: #f5eee7 !important;
+}
+
+/* BAKERY PHILOSOPHY / EXPERIENCE CARDS */
+
+body.dark-theme .experience-section {
+  background: #181614 !important;
+  color: #f5eee7 !important;
+}
+
+body.dark-theme .experience-section > div,
+body.dark-theme .experience-section .experience-card,
+body.dark-theme .experience-section .philosophy-card {
+  background: #24201d !important;
+  border-color: #493b32 !important;
+  color: #f5eee7 !important;
+}
+
+body.dark-theme .experience-section h2,
+body.dark-theme .experience-section h3,
+body.dark-theme .experience-section p,
+body.dark-theme .experience-section span {
+  color: #f5eee7 !important;
+}
+
+/* CONTACT CARDS */
+
+body.dark-theme #contact .contact-card {
+  background: #24201d !important;
+  border: 1px solid #493b32 !important;
+  color: #f5eee7 !important;
+}
+
+/* GENERAL CARD TEXT */
+
+body.dark-theme .product-card h3,
+body.dark-theme .product-card p {
+  color: #f5eee7 !important;
+}
+
+/* FINAL PRODUCT NAME VISIBILITY FIX */
+
+body.dark-theme #menu .product-grid .product-card .product-info h3 {
+  color: #ffffff !important;
+  background: transparent !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+body.dark-theme #menu .product-grid .product-card .product-info {
+  background-color: #24201d !important;
+}
+
+body.dark-theme #menu .product-grid .product-card {
+  background-color: #24201d !important;
+}
+
+/* GALLERY CAPTION DARK MODE FIX */
+
+body.dark-theme #gallery .gallery-item {
+  background: #24201d !important;
+  border: 1px solid #493b32 !important;
+  overflow: hidden;
+}
+
+body.dark-theme #gallery .gallery-item h3 {
+  background: #24201d !important;
+  color: #ffffff !important;
+  padding: 15px !important;
+  margin: 0 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+/* PRODUCT CARD NAME FIX */
+
+body.dark-theme #menu .product-info h3 {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* DARK MODE - PRODUCT CATEGORY LABELS */
+
+body.dark-theme #menu .product-card .product-info .product-tag {
+  display: inline-block !important;
+  background-color: #493326 !important;
+  color: #f5c99f !important;
+  -webkit-text-fill-color: #f5c99f !important;
+  border: 1px solid #806044 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  padding: 6px 12px !important;
+  border-radius: 20px !important;
+}
+/* PREMIUM BAKERY FONT AND COLORS */
+
+body {
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* Product headings */
+.product-info h3,
+.cart-heading,
+.cart-product-name {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Add to Enquiry button */
+.add-to-cart {
+    background: #593b2c;
+    color: #fff8ed;
+    border: 1px solid #593b2c;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background: #b47b4b;
+    border-color: #b47b4b;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Enquiry cart panel */
+.enquiry-cart {
+    background: #fffaf2;
+    border: 1px solid #e8d8c5;
+    border-radius: 14px;
+    color: #493326;
+}
+
+.cart-heading {
+    color: #593b2c;
+    font-size: 25px;
+}
+
+#cartCount {
+    background: #b47b4b;
+    color: white;
+    font-weight: 700;
+}
+
+.cart-item {
+    border-bottom: 1px solid #eadccd;
+}
+
+.cart-product-name {
+    color: #593b2c;
+    font-size: 16px;
+}
+
+.cart-actions {
+    color: #593b2c;
+}
+
+.quantity-btn {
+    background: #f0e2d1;
+    color: #593b2c;
+    border-radius: 6px;
+}
+
+.quantity-btn:hover {
+    background: #b47b4b;
+    color: white;
+}
+
+.remove-item {
+    color: #a34b3d;
+}
+
+.empty-cart,
+.cart-note {
+    color: #8b7463;
+}
+
+/* WhatsApp enquiry button */
+.send-enquiry {
+    background: #593b2c;
+    color: #fff8ed;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.send-enquiry:hover {
+    background: #b47b4b;
+    color: white;
+}
+
+/* Dark mode compatibility */
+body.dark-theme .enquiry-cart {
+    background: #29211d;
+    border-color: #594638;
+    color: #f8eadb;
+}
+
+body.dark-theme .cart-heading,
+body.dark-theme .cart-product-name {
+    color: #f2d3ad;
+}
+
+body.dark-theme .cart-item {
+    border-color: #594638;
+}
+
+body.dark-theme .quantity-btn {
+    background: #49372d;
+    color: #fff0df;
+}
+
+body.dark-theme .empty-cart,
+body.dark-theme .cart-note {
+    color: #c4ad99;
+}
+
+/* ORDER DETAILS SECTION */
+#order-details {
+  padding: 80px 8%;
+  background: #f8f1e7;
+}
+
+.customer-details {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #fffaf3;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(70, 40, 20, 0.10);
+}
+
+.customer-details h2 {
+  text-align: center;
+  color: #5a3020;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #5a3020;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d8c4ad;
+  border-radius: 8px;
+  background: #fff;
+  color: #3b281e;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #a66b43;
+  box-shadow: 0 0 0 3px rgba(166, 107, 67, 0.12);
+}
+
+.form-group textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+@media (max-width: 600px) {
+  #order-details {
+    padding: 55px 5%;
+  }
+
+  .customer-details {
+    padding: 25px 18px;
+  }
+}
+.submit-order-btn {
+    width: 100%;
+    padding: 15px;
+    background: #6b3e2e;
+    color: #fffaf3;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.submit-order-btn:hover {
+    background: #a66b43;
+    transform: translateY(-2px);
+}
+
+/* FIX ORDER DETAILS VISIBILITY IN DARK MODE */
+#order-details .customer-details {
+    background: #fffaf3 !important;
+    color: #3b281e !important;
+}
+
+#order-details .customer-details h2 {
+    color: #5a3020 !important;
+}
+
+#order-details .customer-details label {
+    color: #5a3020 !important;
+}
+
+#order-details .customer-details input,
+#order-details .customer-details textarea,
+#order-details .customer-details select {
+    background: #ffffff !important;
+    color: #3b281e !important;
+    border: 1px solid #d8c4ad !important;
+}
+
+#order-details .customer-details input::placeholder,
+#order-details .customer-details textarea::placeholder {
+    color: #806f63 !important;
+}
+
+#order-details .submit-order-btn {
+    background: #6b3e2e !important;
+    color: #ffffff !important;
+}
+
+
+
+</style>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+<!-- INDEPENDENT STUDENT PROJECT NOTICE -->
+
+<div class="project-notice">
+  Independent student website concept.
+  Not the official website of Flour & Fire.
+  Not affiliated with or endorsed by the business.
+</div>
+
+<!-- NAVIGATION -->
+
+<nav id="top">
+
+  <div class="logo">Flour & Fire</div>
+  <button id="themeToggle"
+        class="theme-toggle"
+        type="button"
+        aria-label="Switch to dark mode">
+  🌙
+</button>
+
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#order-details">Order Details</a></li>
+  </ul>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<header class="hero">
+
+  <div class="hero-content">
+
+    <span class="hero-tag">
+      THE ART OF ARTISAN BAKING
+    </span>
+
+    <h1>
+      Crafted with<br>
+      <span>Flour & Fire.</span>
+    </h1>
+
+    <p>
+      Discover the beauty of artisan baking.
+      From naturally fermented sourdough to handcrafted
+      breads, celebrate the simple joy of freshly baked goodness.
+    </p>
+
+    <div class="hero-buttons">
+
+      <a class="btn" href="#menu">
+        Explore Our Collection
+      </a>
+
+      <a class="btn btn-outline" href="#about">
+        Discover Our Story
+      </a>
+
+    </div>
+
+  </div>
+
+</header>
+
+<!-- ABOUT SECTION -->
+
+<section id="about" class="about-section">
+
+  <div>
+
+    <img
+      class="about-image"
+      src="https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?w=900"
+      alt="Artisan bread freshly baked">
+
+  </div>
+
+  <div class="about-content">
+
+    <span class="section-tag">
+      OUR INSPIRATION
+    </span>
+
+    <h2>
+      Every Loaf Has a Story
+    </h2>
+
+    <p>
+      Bread is more than just food. It is a beautiful combination
+      of patience, craftsmanship and creativity.
+    </p>
+
+    <p>
+      Inspired by the world of artisan baking, Flour & Fire
+      celebrates traditional bread-making techniques and the
+      simple pleasure of enjoying freshly baked creations.
+    </p>
+
+    <p>
+      From rustic sourdough loaves to delicate pastries,
+      every creation tells a story of flavour, texture and tradition.
+    </p>
+
+    <a href="#menu" class="btn" style="margin-top:10px;">
+      Explore the Collection
+    </a>
+
+  </div>
+
+</section>
+
+<!-- MENU SECTION -->
+
+
+
+<section id="menu" class="menu-section">
+
+  <span class="section-tag">THE ARTISAN COLLECTION</span>
+
+  <h2>Explore Artisan Favourites</h2>
+
+  <p class="sub">
+    A selection of bakery-inspired favourites.
+    Product descriptions are illustrative for this student concept
+    and are not a confirmed business menu.
+  </p>
+
+  <!-- MENU SEARCH -->
+  <div class="menu-controls">
+
+    <div class="menu-search">
+      <input
+        type="search"
+        id="menuSearch"
+        placeholder="Search bakery favourites..."
+        aria-label="Search menu items">
+    </div>
+
+    <!-- CATEGORY FILTERS -->
+    <div class="menu-filters">
+
+      <button class="filter-btn active"
+        type="button"
+        data-filter="all"
+        aria-pressed="true">
+        All
+      </button>
+
+      <button class="filter-btn"
+        type="button"
+        data-filter="bread"
+        aria-pressed="false">
+        Artisan Bread
+      </button>
+
+      <button class="filter-btn"
+        type="button"
+        data-filter="pastry"
+        aria-pressed="false">
+        Pastries
+      </button>
+
+    </div>
+  </div>
+ 
+
+  <!-- PRODUCT GRID -->
+  <div class="product-grid" id="productGrid">
+
+    <!-- COUNTRY SOURDOUGH -->
+    <div class="product-card" data-category="bread">
+
+      <img class="product-image"
+        src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=700&q=80"
+        alt="Rustic sourdough bread">
+
+      <div class="product-info">
+
+        <span class="product-tag">ARTISAN FAVOURITE</span>
+
+        <h3>Country Sourdough</h3>
+
+        <p>
+          Rustic bread with a crisp crust, soft centre
+          and naturally fermented character.
+        </p>
+
+        <a href="#contact" class="product-link">
+          Explore More →
+        </a>
+
+        <button class="add-to-cart"
+          type="button"
+          data-product="Country Sourdough">
+          + Add to Enquiry
+        </button>
+
+      </div>
+    </div>
+
+    <!-- FRENCH BAGUETTE -->
+    <div class="product-card" data-category="bread">
+
+      <img class="product-image"
+        src="https://images.unsplash.com/photo-1753011767347-198aede50b37?auto=format&fit=crop&w=700&q=80"
+        alt="Fresh artisan baguettes">
+
+      <div class="product-info">
+
+        <span class="product-tag">CLASSIC BREAD</span>
+
+        <h3>French Baguette</h3>
+
+        <p>
+          A golden crust with a light and airy interior,
+          inspired by traditional French baking.
+        </p>
+
+        <a href="#contact" class="product-link">
+          Explore More →
+        </a>
+
+        <button class="add-to-cart"
+          type="button"
+          data-product="French Baguette">
+          + Add to Enquiry
+        </button>
+
+      </div>
+    </div>
+
+    <!-- ITALIAN FOCACCIA -->
+    <div class="product-card" data-category="bread">
+
+      <img class="product-image"
+        src="https://images.unsplash.com/photo-1767065886275-2a8ff2eaa13a?auto=format&fit=crop&w=700&q=80"
+        alt="Rosemary focaccia bread">
+
+      <div class="product-info">
+
+        <span class="product-tag">HANDCRAFTED</span>
+
+        <h3>Italian Focaccia</h3>
+
+        <p>
+          Soft, airy bread inspired by Italian baking
+          and finished with aromatic herbs.
+        </p>
+
+        <a href="#contact" class="product-link">
+          Explore More →
+        </a>
+
+        <button class="add-to-cart"
+          type="button"
+          data-product="Italian Focaccia">
+          + Add to Enquiry
+        </button>
+
+      </div>
+    </div>
+
+    <!-- BUTTER CROISSANTS -->
+    <div class="product-card" data-category="pastry">
+
+      <img class="product-image"
+        src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80"
+        alt="Freshly baked croissants">
+
+      <div class="product-info">
+
+        <span class="product-tag">BAKERY CLASSIC</span>
+
+        <h3>Butter Croissants</h3>
+
+        <p>
+          Delicate, flaky pastry layers inspired by
+          the timeless art of French patisserie.
+        </p>
+
+        <a href="#contact" class="product-link">
+          Explore More →
+        </a>
+
+        <button class="add-to-cart"
+          type="button"
+          data-product="Butter Croissants">
+          + Add to Enquiry
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- NO SEARCH RESULTS -->
+  <p id="noMenuResults" class="no-menu-results" hidden>
+    No matching favourites found. Try another search.
+  </p>
+
+  <!-- ENQUIRY CART -->
+  <div class="enquiry-cart" id="enquiryCart">
+
+    <div class="cart-heading">
+
+      <h3>Your Enquiry Cart</h3>
+
+      <span id="cartCount">0 items</span>
+
+    </div>
+
+    <div id="cartItems" class="cart-items">
+
+      <p class="empty-cart">
+        Your enquiry cart is empty.
+        Add a favourite to get started!
+      </p>
+
+    </div>
+
+    <button id="sendEnquiry"
+      class="send-enquiry"
+      type="button"
+      disabled>
+      Send Enquiry on WhatsApp →
+    </button>
+
+    <p class="cart-note">
+      Adding items does not confirm an order.
+      Availability and details must be confirmed directly with the bakery.
+    </p>
+
+  </div>
+
+</section>
+<!-- ORDER DETAILS SECTION -->
+
+<section id="order-details">
+
+    <div class="customer-details">
+
+        <h2>Place Your Enquiry</h2>
+        <p>Share your details and preferred pickup information.</p>
+
+        <div class="form-group">
+            <label for="customerName">Your Name</label>
+            <input type="text" id="customerName"
+                   placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="customerPhone">Phone Number</label>
+            <input type="tel" id="customerPhone"
+                   placeholder="Enter your phone number" required>
+        </div>
+
+        <div class="form-group">
+            <label for="pickupDate">Preferred Pickup Date</label>
+            <input type="date" id="pickupDate" required>
+        </div>
+
+        <div class="form-group">
+            <label for="pickupTime">Preferred Pickup Time</label>
+            <input type="time" id="pickupTime" required>
+        </div>
+
+        <div class="form-group">
+            <label for="specialInstructions">Special Instructions</label>
+            <textarea id="specialInstructions"
+                placeholder="Any customisation or special requests?"></textarea>
+        </div>
+<button type="button" id="submitOrderEnquiry" class="submit-order-btn">
+    Submit Enquiry via WhatsApp
+</button>
+    </div>
+
+</section>
+
+  
+
+<!-- GALLERY LIGHTBOX -->
+
+<div class="lightbox" id="galleryLightbox"
+     role="dialog"
+     aria-modal="true"
+     aria-label="Gallery image viewer"
+     aria-hidden="true">
+
+  <button class="lightbox-close"
+          id="lightboxClose"
+          type="button"
+          aria-label="Close gallery">
+    &times;
+  </button>
+
+  <button class="lightbox-prev"
+          id="lightboxPrev"
+          type="button"
+          aria-label="Previous image">
+    &#10094;
+  </button>
+
+  <div class="lightbox-content">
+
+    <img id="lightboxMainImage" src="" alt="">
+
+    <p id="lightboxCaption"></p>
+
+  </div>
+
+  <button class="lightbox-next"
+          id="lightboxNext"
+          type="button"
+          aria-label="Next image">
+    &#10095;
+  </button>
+
+</div>
+
+
+<!-- PHILOSOPHY SECTION -->
+
+<section id="experience" class="experience-section">
+
+  <span class="section-tag">
+    THE ART OF GOOD BAKING
+  </span>
+
+  <h2>What Makes Artisan Baking Special?</h2>
+
+  <p>
+    Great bread begins with simple ingredients,
+    thoughtful techniques and a passion for craftsmanship.
+  </p>
+
+  <div class="experience-grid">
+
+    <div class="experience-card">
+
+      <div class="experience-icon">🌾</div>
+
+      <h3>Simple Ingredients</h3>
+
+      <p>
+        Celebrating the beauty of quality ingredients
+        and the natural character of bread.
+      </p>
+
+    </div>
+
+    <div class="experience-card">
+
+      <div class="experience-icon">⏳</div>
+
+      <h3>Patience & Process</h3>
+
+      <p>
+        Appreciating the time, care and techniques
+        behind traditional artisan baking.
+      </p>
+
+    </div>
+
+    <div class="experience-card">
+
+      <div class="experience-icon">🥖</div>
+
+      <h3>Craftsmanship</h3>
+
+      <p>
+        Finding inspiration in the textures,
+        aromas and flavours of handcrafted breads.
+      </p>
+
+    </div>
+
+  </div>
+  
+<!-- REVIEWS SECTION -->
+<section id="reviews" class="section">
+  <div class="section-heading">
+    <span class="eyebrow">CUSTOMER FEEDBACK</span>
+    <h2>What People Say</h2>
+    <p>Every visit and every experience matters to us.</p>
+  </div>
+
+  <div class="review-grid">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <h3>Your Experience Matters</h3>
+      <p>We would love to hear about your experience at Flour &amp; Fire.</p>
+      <span>Share your feedback</span>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <h3>Fresh Feedback</h3>
+      <p>Customer feedback helps us understand what makes every visit special.</p>
+      <span>Customer feedback</span>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <h3>Be Our First Reviewer</h3>
+      <p>Visited us? Share your genuine experience with others.</p>
+      <span>Your voice matters</span>
+    </div>
+  </div>
+</section>
+
+</section>
+
+<!-- FAQ SECTION -->
+
+<section id="faq" class="faq-section">
+
+  <span class="section-tag">HELP & INFORMATION</span>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <p class="sub">
+    Find answers to common bakery enquiries.
+    These sample answers must be confirmed by the business owner
+    before being published as official information.
+  </p>
+
+  <div class="faq-container">
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        What types of bakery products do you offer?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          This concept showcases artisan breads and pastries.
+          Please contact the bakery to confirm its actual product selection.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        Can I enquire about a custom cake?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          Contact the bakery directly to ask whether custom cakes
+          are available and discuss your requirements.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        How can I enquire about product availability?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          You can use the contact details displayed on this concept website
+          to make an enquiry, subject to confirmation by the business.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        Are takeaway and pickup options available?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          Please contact the bakery to confirm its pickup and takeaway options.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        How can I contact the bakery?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          Visit the Contact section to find the available enquiry options.
+          Confirm the contact details before relying on them.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact" class="contact-section">
+
+  <span class="section-tag">
+    GET IN TOUCH
+  </span>
+
+  <h2>Contact Us</h2>
+
+  <p class="contact-intro">
+    Three ways to reach us — pick what suits you.
+  </p>
+
+  <div class="contact-grid">
+
+    <!-- WHATSAPP CARD -->
+
+    
+<div class="contact-card whatsapp-card">
+
+  <div class="whatsapp-icon">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path fill="currentColor" d="M16 3C8.82 3 3 8.72 3 15.78c0 2.5.74 4.83 2.02 6.8L3.5 29l6.62-1.73A13.2 13.2 0 0 0 16 28.5c7.18 0 13-5.72 13-12.78S23.18 3 16 3zm0 23.2c-1.9 0-3.76-.5-5.37-1.45l-.38-.22-3.93 1.03 1.05-3.8-.25-.39a10.5 10.5 0 0 1-1.62-5.59C5.5 10.06 10.2 5.5 16 5.5s10.5 4.56 10.5 10.28S21.8 26.2 16 26.2zm5.77-7.7c-.32-.16-1.9-.93-2.2-1.04-.3-.11-.52-.16-.74.16-.22.32-.84 1.04-1.03 1.25-.19.21-.38.24-.7.08-.32-.16-1.35-.49-2.58-1.55-.95-.82-1.6-1.83-1.79-2.15-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.74-1.75-1.02-2.4-.27-.63-.55-.54-.74-.55h-.63c-.22 0-.56.08-.85.4-.3.32-1.12 1.09-1.12 2.66s1.15 3.08 1.31 3.29c.16.21 2.26 3.4 5.48 4.76.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.77 2.17-1.52.27-.74.27-1.38.19-1.51-.08-.13-.3-.21-.62-.37z"/>
+    </svg>
+  </div>
+
+  <h3>WhatsApp</h3>
+  <p>Connect with us directly through WhatsApp.</p>
+
+  <a href="https://wa.me/917259644365"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="contact-link">
+    Chat on WhatsApp →
+  </a>
+
+</div>
+
+    <!-- CALL CARD -->
+
+    <div class="contact-card">
+
+      <div class="contact-icon">📞</div>
+
+      <h3>Call Us</h3>
+
+      <p>
+        Contact the bakery directly
+        for enquiries and assistance.
+      </p>
+
+      <a
+        class="contact-link"
+        href="tel:+917259644365">
+
+        Call Now →
+
+      </a>
+
+    </div>
+
+    <!-- ADDRESS CARD -->
+
+    <div class="contact-card">
+
+      <div class="contact-icon">📍</div>
+
+      <h3>Visit Us</h3>
+
+      <p>
+        Palm Meadows, Whitefield,
+        Bengaluru, Karnataka 560066.
+        Exact shop address to be confirmed.
+      </p>
+
+      <a
+        class="contact-link"
+        href="https://www.google.com/maps/search/?api=1&query=Flour+%26+Fire+Palm+Meadows+Whitefield+Bengaluru"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        Get Directions →
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+  <div class="footer-content">
+
+    <div class="footer-brand">
+
+      <h2>Flour & Fire</h2>
+
+      <p>Crafted with Flour & Fire.</p>
+
+      <span>
+        Celebrating the art of artisan baking.
+      </span>
+
+    </div>
+
+    <div class="footer-links">
+
+      <h3>Explore</h3>
+
+      <a href="#about">Our Story</a>
+      <a href="#menu">Our Breads</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#experience">Our Philosophy</a>
+      <a href="#contact">Contact</a>
+
+    </div>
+
+    <div class="footer-contact">
+
+      <h3>Project Information</h3>
+
+      <p>Independent student website concept</p>
+
+      <p>Created as part of a web development project.</p>
+
+      <p>Business details pending verification.</p>
+
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+
+    <p>
+      © 2026 Flour & Fire Website Concept.
+    </p>
+
+    <p>
+      Designed with ❤️ for artisan bakery lovers.
+    </p>
+
+   <a href="#top" id="footerBackToTop" class="footer-back-top">Back to Top ↑</a>
+  </div>
+
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+
+<button
+  id="backToTop"
+  class="back-to-top"
+  aria-label="Back to top">
+
+  ↑
+
+</button>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// Scroll reveal animation
+
+const revealElements = document.querySelectorAll(
+  "#about, #menu, #gallery, #experience, #contact"
+);
+
+const reducedMotion = window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+).matches;
+
+if ("IntersectionObserver" in window && !reducedMotion) {
+
+  revealElements.forEach(element => {
+    element.classList.add("reveal");
+  });
+
+  const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting) {
+
+        entry.target.classList.add("active");
+
+        observer.unobserve(entry.target);
+
+      }
+
+    });
+
+  }, {
+    threshold: 0.12
+  });
+
+  revealElements.forEach(element => {
+    observer.observe(element);
+  });
+
+}
+
+// Back to top button
+
+const backToTopButton = document.getElementById("backToTop");
+
+window.addEventListener("scroll", () => {
+
+  if (window.scrollY > 300) {
+
+    backToTopButton.classList.add("show");
+
+  } else {
+
+    backToTopButton.classList.remove("show");
+
+  }
+
+});
+
+backToTopButton.addEventListener("click", () => {
+
+  window.scrollTo({
+    top: 0,
+    behavior: reducedMotion ? "auto" : "smooth"
+  });
+
+});
+// Footer Back to Top link
+
+const footerBackToTop = document.getElementById("footerBackToTop");
+
+footerBackToTop.addEventListener("click", function(event) {
+  event.preventDefault();
+
+  window.scrollTo({
+    top: 0,
+    behavior: reducedMotion ? "auto" : "smooth"
+  });
+});
+
+// MENU FILTER AND SEARCH FUNCTIONALITY
+
+const menuSearch = document.getElementById("menuSearch");
+const filterButtons = document.querySelectorAll(".filter-btn");
+const productCards = document.querySelectorAll(".product-card");
+const noMenuResults = document.getElementById("noMenuResults");
+
+let selectedCategory = "all";
+
+function filterMenu() {
+
+  const searchText = menuSearch.value.toLowerCase().trim();
+
+  let visibleCount = 0;
+
+  productCards.forEach(card => {
+
+    const category = card.dataset.category;
+
+    const productName = card.querySelector("h3").textContent.toLowerCase();
+
+    const productDescription = card.querySelector("p").textContent.toLowerCase();
+
+    const matchesCategory =
+      selectedCategory === "all" || category === selectedCategory;
+
+    const matchesSearch =
+      productName.includes(searchText) ||
+      productDescription.includes(searchText);
+
+    if (matchesCategory && matchesSearch) {
+
+      card.hidden = false;
+      visibleCount++;
+
+    } else {
+
+      card.hidden = true;
+
+    }
+
+  });
+
+  noMenuResults.hidden = visibleCount !== 0;
+
+}
+
+// CATEGORY BUTTON CLICK
+
+filterButtons.forEach(button => {
+
+  button.addEventListener("click", () => {
+
+    selectedCategory = button.dataset.filter;
+
+    filterButtons.forEach(btn => {
+
+      btn.classList.remove("active");
+      btn.setAttribute("aria-pressed", "false");
+
+    });
+
+    button.classList.add("active");
+    button.setAttribute("aria-pressed", "true");
+
+    filterMenu();
+
+  });
+
+});
+
+// SEARCH INPUT
+
+menuSearch.addEventListener("input", filterMenu);
+
+// GALLERY LIGHTBOX FUNCTIONALITY
+
+const galleryImages = document.querySelectorAll(".lightbox-image");
+
+const galleryLightbox = document.getElementById("galleryLightbox");
+const lightboxMainImage = document.getElementById("lightboxMainImage");
+const lightboxCaption = document.getElementById("lightboxCaption");
+
+const lightboxClose = document.getElementById("lightboxClose");
+const lightboxPrev = document.getElementById("lightboxPrev");
+const lightboxNext = document.getElementById("lightboxNext");
+
+let currentGalleryIndex = 0;
+let previousFocus = null;
+
+const galleryTitles = [
+  "Rustic Sourdough",
+  "Freshly Baked Breads",
+  "Golden Pastries",
+  "Handcrafted Focaccia"
+];
+
+function showGalleryImage(index) {
+
+  currentGalleryIndex =
+    (index + galleryImages.length) % galleryImages.length;
+
+  const selectedImage = galleryImages[currentGalleryIndex];
+
+  lightboxMainImage.src = selectedImage.src;
+  lightboxMainImage.alt = selectedImage.alt;
+
+  lightboxCaption.textContent =
+    galleryTitles[currentGalleryIndex];
+
+}
+
+function openGalleryLightbox(index) {
+
+  previousFocus = document.activeElement;
+
+  showGalleryImage(index);
+
+  galleryLightbox.classList.add("active");
+  galleryLightbox.setAttribute("aria-hidden", "false");
+
+  document.body.style.overflow = "hidden";
+
+  lightboxClose.focus();
+
+}
+
+function closeGalleryLightbox() {
+
+  galleryLightbox.classList.remove("active");
+  galleryLightbox.setAttribute("aria-hidden", "true");
+
+  document.body.style.overflow = "";
+
+  if (previousFocus) {
+    previousFocus.focus();
+  }
+
+}
+
+galleryImages.forEach((image, index) => {
+
+  image.addEventListener("click", () => {
+    openGalleryLightbox(index);
+  });
+
+  image.addEventListener("keydown", event => {
+
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openGalleryLightbox(index);
+    }
+
+  });
+
+});
+
+lightboxClose.addEventListener("click", closeGalleryLightbox);
+
+lightboxPrev.addEventListener("click", () => {
+  showGalleryImage(currentGalleryIndex - 1);
+});
+
+lightboxNext.addEventListener("click", () => {
+  showGalleryImage(currentGalleryIndex + 1);
+});
+
+galleryLightbox.addEventListener("click", event => {
+
+  if (event.target === galleryLightbox) {
+    closeGalleryLightbox();
+  }
+
+});
+
+document.addEventListener("keydown", event => {
+
+  if (!galleryLightbox.classList.contains("active")) {
+    return;
+  }
+
+  if (event.key === "Escape") {
+    closeGalleryLightbox();
+  }
+
+  if (event.key === "ArrowRight") {
+    showGalleryImage(currentGalleryIndex + 1);
+  }
+
+  if (event.key === "ArrowLeft") {
+    showGalleryImage(currentGalleryIndex - 1);
+  }
+
+});
+
+// FAQ ACCORDION FUNCTIONALITY
+
+const faqItems = document.querySelectorAll(".faq-item");
+
+faqItems.forEach(item => {
+
+  const question = item.querySelector(".faq-question");
+
+  question.addEventListener("click", () => {
+
+    const isOpen = item.classList.contains("open");
+
+    // Close all FAQ items
+    faqItems.forEach(faq => {
+
+      faq.classList.remove("open");
+
+      faq.querySelector(".faq-question")
+        .setAttribute("aria-expanded", "false");
+
+    });
+
+    // Open selected item
+    if (!isOpen) {
+
+      item.classList.add("open");
+
+      question.setAttribute("aria-expanded", "true");
+
+    }
+
+  });
+
+});
+
+// DARK AND LIGHT MODE FUNCTIONALITY
+
+const themeToggle = document.getElementById("themeToggle");
+
+// Load saved theme or use light mode
+const savedTheme = localStorage.getItem("flourFireTheme");
+
+if (savedTheme === "dark") {
+  document.body.classList.add("dark-theme");
+}
+
+function updateThemeButton() {
+
+  const isDark =
+    document.body.classList.contains("dark-theme");
+
+  themeToggle.textContent = isDark ? "☀️" : "🌙";
+
+  themeToggle.setAttribute(
+    "aria-label",
+    isDark ? "Switch to light mode" : "Switch to dark mode"
+  );
+
+}
+
+updateThemeButton();
+
+themeToggle.addEventListener("click", () => {
+
+  document.body.classList.toggle("dark-theme");
+
+  const isDark =
+    document.body.classList.contains("dark-theme");
+
+  localStorage.setItem(
+    "flourFireTheme",
+    isDark ? "dark" : "light"
+  );
+
+  updateThemeButton();
+
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const cart = {};
+
+  const cartCount = document.getElementById("cartCount");
+  const cartItems = document.getElementById("cartItems");
+const submitOrderEnquiry = document.getElementById("submitOrderEnquiry");
+
+  const menuSearch = document.getElementById("menuSearch");
+  const productCards = document.querySelectorAll(".product-card");
+  const filterButtons = document.querySelectorAll(".filter-btn");
+  const noResults = document.getElementById("noMenuResults");
+
+  let activeCategory = "all";
+
+  // ADD PRODUCT TO CART
+  document.addEventListener("click", function (event) {
+
+    const button = event.target.closest(".add-to-cart");
+
+    if (!button) return;
+
+    const product = button.dataset.product;
+
+    if (!product) return;
+
+    cart[product] = (cart[product] || 0) + 1;
+
+    renderCart();
+
+    button.textContent = "✓ Added";
+    
+    setTimeout(() => {
+      button.textContent = "+ Add to Enquiry";
+    }, 1000);
+
+  });
+
+  // RENDER CART
+  function renderCart() {
+
+    const products = Object.entries(cart);
+
+    const totalItems = products.reduce(
+      (total, item) => total + item[1], 0
+    );
+
+    cartCount.textContent =
+      totalItems + (totalItems === 1 ? " item" : " items");
+
+    sendEnquiry.disabled = totalItems === 0;
+
+    if (products.length === 0) {
+
+      cartItems.innerHTML =
+        '<p class="empty-cart">Your enquiry cart is empty. Add a favourite to get started!</p>';
+
+      return;
+    }
+
+    cartItems.innerHTML = products.map(([name, quantity]) => `
+
+      <div class="cart-item">
+
+        <span class="cart-product-name">${name}</span>
+
+        <div class="cart-actions">
+
+          <button type="button" class="quantity-btn"
+            data-action="decrease" data-product="${name}">−</button>
+
+          <span>${quantity}</span>
+
+          <button type="button" class="quantity-btn"
+            data-action="increase" data-product="${name}">+</button>
+
+          <button type="button" class="remove-item"
+            data-action="remove" data-product="${name}">
+            Remove
+          </button>
+
+        </div>
+
+      </div>
+
+    `).join("");
+
+  }
+
+  // CART QUANTITY CONTROLS
+  cartItems.addEventListener("click", function (event) {
+
+    const button = event.target.closest("[data-action]");
+
+    if (!button) return;
+
+    const product = button.dataset.product;
+    const action = button.dataset.action;
+
+    if (action === "increase") {
+      cart[product]++;
+    }
+
+    if (action === "decrease") {
+      cart[product]--;
+
+      if (cart[product] <= 0) {
+        delete cart[product];
+      }
+    }
+
+    if (action === "remove") {
+      delete cart[product];
+    }
+
+    renderCart();
+
+  });
+
+  // CATEGORY FILTERS
+  filterButtons.forEach(button => {
+
+    button.addEventListener("click", function () {
+
+      activeCategory = this.dataset.filter;
+
+      filterButtons.forEach(btn => {
+        btn.classList.remove("active");
+        btn.setAttribute("aria-pressed", "false");
+      });
+
+      this.classList.add("active");
+      this.setAttribute("aria-pressed", "true");
+
+      filterProducts();
+
+    });
+
+  });
+
+  // SEARCH
+  menuSearch.addEventListener("input", filterProducts);
+
+  function filterProducts() {
+
+    const searchText = menuSearch.value.toLowerCase().trim();
+
+    let visibleCount = 0;
+
+    productCards.forEach(card => {
+
+      const matchesCategory =
+        activeCategory === "all" ||
+        card.dataset.category === activeCategory;
+
+      const matchesSearch =
+        card.textContent.toLowerCase().includes(searchText);
+
+      const visible = matchesCategory && matchesSearch;
+
+      card.style.display = visible ? "" : "none";
+
+      if (visible) visibleCount++;
+
+    });
+
+    noResults.hidden = visibleCount !== 0;
+
+  }
+
+  // WHATSAPP ENQUIRY
+sendEnquiry.addEventListener("click", function () {
+
+    const products = Object.entries(cart);
+
+    if (products.length === 0) return;
+
+    const message = [
+        "Hello Flour & Fire!",
+        "",
+        "I would like to enquire about these products:",
+        "",
+        ...products.map(([name, quantity]) =>
+            `${name} - Quantity: ${quantity}`
+        ),
+        "",
+        "Please share the availability and details.",
+        "",
+        "Thank you!"
+    ].join("\n");
+
+    // Bakery WhatsApp number
+    const whatsappNumber = "917259644365";
+
+    const whatsappURL =
+    `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+window.open(whatsappURL, "_blank");
+});
+
+// WHATSAPP ENQUIRY FUNCTION
+function openWhatsAppEnquiry(includeCustomerDetails) {
+
+    const products = Object.entries(cart);
+
+    if (products.length === 0) {
+        alert("Please add at least one product to your enquiry cart.");
+        return;
+    }
+
+    let customerDetails = [];
+
+    if (includeCustomerDetails) {
+
+        const customerName = document.getElementById("customerName").value.trim();
+        const customerPhone = document.getElementById("customerPhone").value.trim();
+        const pickupDate = document.getElementById("pickupDate").value;
+        const pickupTime = document.getElementById("pickupTime").value;
+        const specialInstructions = document.getElementById("specialInstructions").value.trim();
+
+        if (!customerName || !customerPhone || !pickupDate || !pickupTime) {
+            alert("Please fill in your name, phone number, pickup date and pickup time.");
+            return;
+        }
+
+        customerDetails = [
+            "",
+            "CUSTOMER DETAILS",
+            `Name: ${customerName}`,
+            `Phone: ${customerPhone}`,
+            `Pickup Date: ${pickupDate}`,
+            `Pickup Time: ${pickupTime}`,
+            `Special Instructions: ${specialInstructions || "None"}`
+        ];
+    }
+
+    const message = [
+        "Hello Flour & Fire!",
+        "",
+        "I would like to enquire about these products:",
+        "",
+        ...products.map(([name, quantity]) =>
+            `${name} - Quantity: ${quantity}`
+        ),
+        ...customerDetails,
+        "",
+        "Please confirm availability and details.",
+        "",
+        "Thank you!"
+    ].join("\n");
+
+    const whatsappNumber = "917259644365";
+
+    const whatsappURL =
+        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+    // Opens WhatsApp with a pre-filled message.
+    // Customer must manually review and press Send.
+    window.open(whatsappURL, "_blank");
+}
+
+// MENU CART WHATSAPP BUTTON
+sendEnquiry.addEventListener("click", function () {
+    openWhatsAppEnquiry(false);
+});
+
+// ORDER DETAILS WHATSAPP BUTTON
+submitOrderEnquiry.addEventListener("click", function () {
+    openWhatsAppEnquiry(true);
+});
+// INITIAL RENDER
+renderCart();
+
+});
+</script>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a
+  href="https://wa.me/917259644365"
+  class="floating-whatsapp"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat with Flour & Fire on WhatsApp"
+  title="Chat with us on WhatsApp">
+
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor" d="M16 3C8.82 3 3 8.72 3 15.78c0 2.5.74 4.83 2.02 6.8L3.5 29l6.62-1.73A13.2 13.2 0 0 0 16 28.5c7.18 0 13-5.72 13-12.78S23.18 3 16 3zm0 23.2c-1.9 0-3.76-.5-5.37-1.45l-.38-.22-3.93 1.03 1.05-3.8-.25-.39a10.5 10.5 0 0 1-1.62-5.59C5.5 10.06 10.2 5.5 16 5.5s10.5 4.56 10.5 10.28S21.8 26.2 16 26.2zm5.77-7.7c-.32-.16-1.9-.93-2.2-1.04-.3-.11-.52-.16-.74.16-.22.32-.84 1.04-1.03 1.25-.19.21-.38.24-.7.08-.32-.16-1.35-.49-2.58-1.55-.95-.82-1.6-1.83-1.79-2.15-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.74-1.75-1.02-2.4-.27-.63-.55-.54-.74-.55h-.63c-.22 0-.56.08-.85.4-.3.32-1.12 1.09-1.12 2.66s1.15 3.08 1.31 3.29c.16.21 2.26 3.4 5.48 4.76.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.77 2.17-1.52.27-.74.27-1.38.19-1.51-.08-.13-.3-.21-.62-.37z"/>
+  </svg>
+
+</a>
+
+</body>
+</html>
